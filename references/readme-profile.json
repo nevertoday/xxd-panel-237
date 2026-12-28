@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 237｜Y2K Sticker Collage: breaks the same subject from a photo into several cut-out stickers in different poses, sizes and crops — candid-looking moments, one or two exaggerated close-ups and deliberately oversized slices — each with a thick white die-cut border, scattered, slightly rotated and overlapping in art-directed chaos on a pale grey-lavender neo-Y2K kawaii zine page, with acid lime and cobalt blue as accent colours plus a few colours from the photo, a little Japanese-magazine annotation lines, bubble graffiti stickers and comic doodles, and small cheeky handwritten captions like margin notes or chat snippets; no unrelated objects are added. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-237 or asks for neo-Y2K sticker collage, kawaii zine or die-cut sticker layouts from a photo.",
-  "short_description": "Y2K贴纸拼贴：把同一主体拆成几张白边贴纸，散落在淡灰紫的 neo-Y2K 小志上",
+  "short_description": "蓝绿泡泡涂鸦·白边模切·千禧大头贴：把同一主体拆成几张白边贴纸，散落在淡灰紫的 neo-Y2K 小志上",
   "zh-CN": {
-    "name": "Y2K贴纸拼贴",
+    "name": "蓝绿泡泡涂鸦·白边模切·千禧大头贴",
+    "old_name": "Y2K贴纸拼贴",
+    "open": "原本单角度的照片，被拆成几张白边贴纸。淡灰紫底上贴着特写、绿便签和涂鸦，热闹得很。",
+    "points": [
+      {
+        "title": "头像连拍配五官大特写",
+        "text": "丸子头女孩那张，她一会儿托下巴眨眼，一会儿双手托腮发呆。旁边还插进单眼和带鼻环的鼻嘴特写，把五官放大到撑满方框。远近大小来回跳，一张静照倒像翻了几页连拍。",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "冷硬高楼撞上了荧光涂鸦",
+        "text": "写字楼那张，冷硬高楼偏偏和荧光绿星星、蓝爱心凑成一对。入口贴纸左下角还斜粘着绿便签。俏皮涂鸦冲淡了沉闷，把严肃建筑拉出了轻快感。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "只写「贴纸拼贴」，原图多半只会被复制缩小。得写明将同一对象拆成多角度切片，加一两张特写。每片包上模切白边，画面才有节奏。",
+    "trick_prompt": "淡灰紫底贴纸拼贴，将同一主体拆成多角度、多尺度的白边模切切片，含局部放大特写，配绿便签与蓝涂鸦。",
+    "when": "单主体、有耐看局部的照片：一只猫、几本旧书、戴配饰的人像或利落大楼。",
     "tagline": "把同一主体拆成几张白边贴纸，散落在一页淡灰紫的 neo-Y2K 小志上。",
     "look": "同一个主体被拆成多张不同姿态、不同大小、不同裁切的贴纸：几个像随手抓拍的瞬间、一两个夸张的局部特写，还有故意裁得很大的主体切片，不加入无关的东西。每张贴纸都有明显的白色模切边，错落、轻微旋转、彼此穿插或叠压，看起来随手，实际主次清楚。底色是淡灰紫，强调色是酸柠绿和钴蓝，再配少量从照片整理出的颜色；旁边点缀一点日系杂志标注线、泡泡涂鸦贴纸和漫画小涂鸦。小字像杂志边注、聊天碎语或吐槽，俏皮而轻。",
     "traits": ["neo-Y2K", "白边贴纸", "淡灰紫", "酸柠钴蓝", "散落拼贴", "杂志小注"],
