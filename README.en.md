@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 237｜Y2K Sticker Collage
+# XXD Panel 237｜Blue-Green Bubble Doodles · White Die-Cuts · Y2K Photo Booth
 
 **Breaks one subject into white-bordered stickers scattered across a pale grey-lavender neo-Y2K zine page.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The original single-view photo is cut into several white-edged stickers. Close-ups, a green sticky note and doodles are layered over a pale grey-lavender background for a lively, busy look.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-08.png" alt="Portraits and close-ups"><br><strong>Portraits and close-ups</strong><br>In the topknot portrait, the person props their chin and winks in one shot, then rests their face in both hands in another. Close-ups of one eye and a nose and mouth with a nose ring slip in beside them, each feature enlarged to fill its frame. The sizes keep jumping from large to small and back, so one still image feels like flipping through several frames from a burst of shots.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Skyscrapers meet neon doodles"><br><strong>Skyscrapers meet neon doodles</strong><br>In the office-building image, cool, hard-edged towers pair up with acid-lime stars and a blue heart. A green note is stuck on at an angle, just to the lower left of the sticker showing the entrance. The cheeky doodles soften the gloom and give the serious architecture a lighter feel.</td>
+  </tr>
+</table>
+
+**Steal this trick:** If you only write “sticker collage”, the original photo will probably just be copied and shrunk. Say to split the same subject into slices from different angles, then add one or two close-ups. Give each slice a die-cut white border, and the composition gets its rhythm.
+
+Copy this line:
+
+> Sticker collage on a pale grey-lavender background, splitting the same subject into die-cut slices shown from multiple angles and at different scales, each with a white border, including enlarged close-ups, with a green sticky note and blue doodles.
+
+**When to use it:** Photos with one subject and details that reward a closer look: a cat, a few old books, a portrait with accessories, or a sleek building.
+
+**Formerly:** Y2K Sticker Collage<br>**Keywords:** Neo-Y2K · White-bordered stickers · Pale grey-lavender · Acid lime and cobalt · Scattered collage · Magazine side notes
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 237 prompt.
 
-- **What it looks like:** The same subject is split into several stickers in different poses, sizes and crops: a few moments that look like candid snaps, one or two exaggerated close-ups and some deliberately oversized slices, with nothing unrelated added. Every sticker has a clear white die-cut border, and they are staggered, slightly rotated, tucked into or over one another, so it looks casual while the hierarchy stays clear. The background is pale grey-lavender, the accents are acid lime and cobalt blue, plus a few colours drawn from the photo, with a touch of Japanese-magazine annotation lines, bubble graffiti stickers and comic doodles. Small text reads like magazine margin notes, chat snippets or cheeky asides.
-- **Keywords:** Neo-Y2K · White-bordered stickers · Pale grey-lavender · Acid lime and cobalt · Scattered collage · Magazine side notes
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
